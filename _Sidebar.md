@@ -1,0 +1,22 @@
+# SwiftBinaryCoder
+
+[Home](Home)
+
+[Null](Null)
+[Booleans](Booleans)
+[Integers](Integers)
+[Floating point](Floating-Point)
+[Strings](Strings)
+[Data](Data)
+[Arrays](Arrays)
+[Maps](Maps)
+[Dates](Dates)
+[Extensions](Extensions)
+[Optionals](Optionals)
+[Enums](Enums)
+[URL](URL)
+[UUID](UUID)
+[Decimal](Decimal)
+[Nested values](Nested-Values)
+[Classes](Classes)
+[Strategies](Strategies)
